@@ -1,0 +1,3 @@
+// 调用方法：
+# 假设你在项目根目录 D:\XPlatUItest\PlayWright
+node src/index.js D:\XPlatUItest\PlayWright\screenshot.png
